@@ -1,0 +1,20 @@
+.Blog {
+    background-color: #f9f9f9;
+    padding: 50px 100px;
+    text-align: center;
+    
+    font-size: 54px;
+    ;
+    font-weight: bold;
+}
+
+.Blog .gallery{
+    padding: 50px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    
+}
+.gallery-item img{
+    max-width: 450px;
+}

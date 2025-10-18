@@ -1,0 +1,22 @@
+.Menu .products-container{
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+}
+.Menu {
+    padding: 20px 100px;
+}
+
+.Menu .menu-items{
+    display: flex;
+    flex-wrap: wrap;
+    
+    margin: 20px 145px;
+}
+
+.Menu button{
+    margin: 0 10px;
+    padding: 10px 20px;
+    background-color:  royalblue;
+    border-radius: 5px;
+    color: white;
+}
